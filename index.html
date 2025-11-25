@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Card</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fdf7f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      display: flex;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      overflow: hidden;
+      max-width: 700px;
+    }
+
+    .card img {
+      width: 50%;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 24px;
+      width: 50%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .category {
+      font-size: 12px;
+      letter-spacing: 5px;
+      color: #777;
+      margin-bottom: 8px;
+      margin-top: 10px;
+      text-transform: uppercase;
+    }
+
+    .title {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 12px;
+      color: #222;
+    }
+
+    .description {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+
+    .price {
+      font-size: 20px;
+      font-weight: bold;
+      color: #147a46;
+      margin-right: 12px;
+    }
+
+    .old-price {
+      font-size: 14px;
+      color: #999;
+      text-decoration: line-through;
+    }
+
+    .button {
+      margin-top: 20px;
+      padding: 12px;
+      background: #147a46;
+      color: white;
+      font-size: 14px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .button:hover {
+      background: #0e5d35;
+    }
+
+    /* --- ВОТ ДОБАВЛЕННЫЙ @media --- */
+    @media screen and (max-width: 480px) {
+      .card {
+        flex-direction: column;
+        max-width: 100%;
+      }
+
+      .card img {
+        width: 100%;
+      }
+
+      .card-content {
+        width: 100%;
+      }
+    }
+    /* --- КОНЕЦ @media --- */
+
+  </style>
+</head>
+<body>
+    <div class="card">
+    <img src="images/image-product-desktop.jpg" alt="Perfume">
+    <div class="card-content">
+      <div class="category">Perfume</div>
+      <div class="title">Gabrielle Essence Eau De Parfum</div>
+      <div class="description">
+        A floral, solar and voluptuous interpretation composed by Olivier Polge,
+        Perfumer-Creator for the House of CHANEL.
+      </div>
+      <div>
+        <span class="price">$149.99</span>
+        <span class="old-price">$169.99</span>
+      </div>
+      <button class="button">Add to Cart</button>
+    </div>
+  </div>
+</body>
+</html>
